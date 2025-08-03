@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/flipkart-clone/static/css/main.5e5f7e74.css",
+    "main.js": "/flipkart-clone/static/js/main.b60846a7.js",
+    "index.html": "/flipkart-clone/index.html",
+    "main.5e5f7e74.css.map": "/flipkart-clone/static/css/main.5e5f7e74.css.map",
+    "main.b60846a7.js.map": "/flipkart-clone/static/js/main.b60846a7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5e5f7e74.css",
+    "static/js/main.b60846a7.js"
+  ]
+}
